@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Photo Album</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1>Photo Album</h1>
+
+	<div id="gallery">
+		<?php include 'load_images.php'; ?>
+	</div>
+
+	<form action="upload.php" method="post" enctype="multipart/form-data">
+		<h2>Upload Your Photos</h2>
+		<input type="file" name="file-upload[]" id="file-upload" multiple>
+		<label for="file-upload">Choose Files</label>
+		<input type="submit" name="submit" value="Upload">
+	</form>
+
+	<script src="script.js"></script>
+</body>
+</html>
